@@ -1,5 +1,7 @@
 # SauceDemo Playwright E2E
 
+![CI](https://github.com/Belaalos/storefront-e2e-playwright/actions/workflows/playwright.yml/badge.svg)
+
 End to end tests for the practice shop [saucedemo.com](https://www.saucedemo.com), written with Playwright (JavaScript). I built this next to my Selenium + pytest project to practise the same scenarios with a different tool.
 
 ![Playwright report](docs/report.png)
